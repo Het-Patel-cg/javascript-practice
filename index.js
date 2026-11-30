@@ -1,0 +1,1348 @@
+// // console.log("hello!!");
+// // console.log("i am learning javascript");
+
+
+// // let x= 25;
+// // let y= 5;
+// // x/=y
+// // console.log(x)
+
+// // let time= 35;
+// // let worker= 7;
+// // time/=worker;
+// // console.log(time)
+
+// // let datapack= 2048;
+// // let person= 2;
+// // datapack/=person;
+// // console.log(datapack)
+
+
+// // let playlist= 6;
+// // let songs= 82;
+// // songs%=playlist;
+// // console.log("no. of songs per playlist is", songs)
+
+
+// // let prompt = require("prompt-sync")();
+// // let age = prompt("enter your age: ");
+// // console.log(`my age is ${age}`)
+
+// // console.log(7==7);
+// // console.log(7!=7);
+
+// // let storedpin= 1234;
+// // let enteredpin= "1234";
+// // let res= (storedpin == enteredpin);
+// // console.log("the enteres pin is correct?",res)
+
+// //  let savedTheme = "dark theme";
+// //  let enteredTheme = "light theme";
+// //  let res = (savedTheme === enteredTheme);
+// //  console.log("The entered theme is same?:", res);
+
+// // let savedlanguage = "english";
+// // let currentlanguage = "german";
+// // let res = (savedlanguage != currentlanguage);
+// // console.log("Is the language same?",res)
+
+// // let scannedproductid="1234het"
+// // let storedproductid="1234het"
+// // let res = (scannedproductid === storedproductid)
+// // console.log("same")
+
+// // let selectedpayment = "online"
+// // let savedpayment = "online"
+// // let res = (selectedpayment === savedpayment)
+// // console.log("payment recieved of 1,64,900")
+
+// // let selected_countrycode=+91
+// // let saved_countrycode=+22
+// // let res= (selected_countrycode!==saved_countrycode)
+// // console.log("country codes are different")
+
+// // let currentdevice = "laptop"
+// // let registereddevice = "mobile"
+// // let res = (currentdevice !== registereddevice)
+// // console.log("devices not same")
+
+// // true=1
+// // false=0
+// // null=0
+// // undefined=NaN
+// // {}=NaN
+// // []=0
+
+// // let roomtemp = 37;
+// // let comfortlim = 30;
+// // let res = (roomtemp > comfortlim);
+// // console.log("u can turn on ac")
+
+//  let arrivingbefore = 17;
+//  let expected = 20;
+//  let res = arrivingbefore < expected
+//  console.log(res)
+
+// let employhour = 4;
+// let workinghour= 4;
+// let res = employhour >= workinghour
+// console.log(res)
+
+
+// let email = true;
+// let phone = true;
+// let isValid= email && phone;
+// console.log("verfied badge approved", isValid)
+
+// let newUser = true;
+// let existingUser = false;
+// let res = newUser || existingUser;
+// console.log("true")
+
+// let loggedin = true;
+// let signup = !loggedin;
+// console.log(`should we show him the the signup button? ${signup}`)
+
+// let x= 90;
+// let y=x++;
+// console.log(y,x)
+
+//  let x = 100;
+//  let y = x--;
+//  console.log(y,x)
+
+// let x= 99;
+// let y=++x;
+// console.log(y,x)
+
+// let x = 99;
+// let y = --x;
+// console.log(y,x)
+
+// marks = 32;
+
+// if(marks<35){
+//     console.log("fail")
+// }
+
+// number = 1
+// if(number>=0){
+//     console.log("positive")
+// }
+
+// idpass = true;
+// if(idpass==true){
+//     console.log("login successfull")
+// }
+
+// let isloggedin=false;
+
+// if(isloggedin==false){
+//     console.log("user not logged in")
+// }
+
+// age = 19
+
+// if(age>=18){
+//     console.log("eligible")
+// }
+
+// let temp = 31;
+
+// if(temp>30){
+//     console.log("its hot")
+// }
+
+// let num=99;
+
+// if(num %2 ==0){
+//     console.log("even")
+
+//} else{
+//     console.log("odd")
+// }
+
+//  year=2016
+//  if(year %4==0){
+//      console.log("leap year")
+//  }else{
+//     console.log("not a leap")
+//  }
+
+// let ch = "h";
+
+// if (ch === "a" || ch === "e" || ch === "i" || ch === "o" || ch === "u") {
+//     console.log("vowel");
+// } else {
+//     console.log("consonant");
+// }
+
+// let num = 1;
+// if(num>0){
+//     console.log("positive")
+// }else if(num<0){
+//     console.log("negative")
+// }else{
+//     console.log("zero")
+// }
+
+
+// let marks= 30
+// if(marks>33){
+//     console.log("passed")
+// }else if(marks===33){
+//     console.log("just passed")
+// }else{
+//     console.log("failed")
+// }
+
+
+// let marks = 35
+// if(marks<0 || marks>100){
+//     console.log("invalid marks")
+// }else{
+//     if(mark>35){
+//         console.log("passed")
+//     }else if(marks===35){
+//         console.log("just passed")
+//     }else{
+//         console.log("failed")
+//     }
+// }
+
+
+// age = 75
+// if(age<12){
+//     console.log("child, 100")
+// }else if(age<=59){
+//     console.log("adult, 200")
+// }else{
+//     console.log("senior, 150")
+// }
+
+
+// let num1 = 7
+// let num2 = 18
+// let num3 = 45
+// if(num1>num2 && num1>num3){
+//     console.log("num1 is greater")
+// }else if(num2>num1 && num2>num3){
+//     console.log("num2 is greater")
+// }else{
+//     console.log("num3 is greater")
+// }
+
+
+// let islogged=true
+// let isadmin=true
+// if(islogged){
+//     if(isadmin){
+//         console.log("admin panel")
+//     }
+// }
+
+
+// let marks= 45
+// if(marks>=35){
+//     console.log("passed")
+//     if(marks>=90){
+//         console.log("excellent")
+//     }
+// }
+
+// let day = 4
+// switch(day){
+//     case 1:
+//         console.log("monday")
+//         break;
+//     case 2:
+//         console.log("tuesday")
+//         break;
+//     case 3:
+//         console.log("wednesday")
+//         break;
+//     case 4:
+//         console.log("thursday")
+//         break;
+//     case 5:
+//         console.log("friday")
+//         break;
+//     case 6:
+//         console.log("saturday")
+//         break;
+//     case 7:
+//         console.log("sunday")
+//         breakl;
+//     default:
+//         console.log("invalid day") 
+//     }        
+
+
+// let menu = 3
+// switch(menu){
+//     case 1:
+//         console.log("pizza");
+//         break;
+//     case 2:
+//         console.log("burger");
+//         break;
+//     case 3:
+//         console.log("pasta");
+//         break;
+//     default:
+//         console.log("enter valid item")
+// }
+
+
+// let marks = 45
+// switch(true){
+//     case(marks>=90):
+//         console.log("A")
+//         break;
+//     case(marks>=80):
+//         console.log("B")
+//         break;
+//     case(marks>=70) :
+//         console.log("C")
+//         break;
+//     case(marks>=60):
+//         console.log("D")
+//         break;
+//     case(marks<=35):
+//         console.log("F")
+//         break;
+//     default:
+//         console.log("invalid")
+// }
+
+
+// let num = 33;
+
+// if(num%2==0){
+//     console.log("even");
+// }else{
+//     console.log("odd");
+// }
+// let result = num%2==0 ? "even" : "odd";
+// console.log(result);
+
+// let num = 18;
+// if(num<0){
+//     console.log("negative");
+// }else if(num>0){
+//     console.log("positive");
+// }else{
+//     console.log("zero");
+// }
+// let result = num<0 ? "negative" : (num>0 ? "positive" : "zero");
+// console.log(result);
+
+
+// let marks = 45;
+// if(marks>33){
+//     console.log("Passed");
+// }else if(marks===33){
+//     console.log("Just Passed");
+// }else{
+//     console.log("Failed");
+// }
+
+// let result = marks>33 ? "Passed" : (marks===33 ? "Just Passed" : "Failed");
+
+
+// let num1 = 18
+// let num2 = 45
+// console.log(num1>num2 ? "num1 is greater" : "num2 is greater")
+
+
+// for(initialization; condition; updation(inc/dec)){
+
+// }                    //syntax for loop//
+
+
+
+// for (let i=1; i<=5; i+=2){
+//     console.log(i)
+// }
+
+// let sum = 0
+// for (let i=1; i<=10; i++){
+//     sum+=i
+
+// console.log(`the sum of ten numbers are ${sum}`)
+// }
+
+
+// for (let i=-9; i<=9; i+=2){
+//     console.log(i)
+// }
+
+// let bag = "";
+
+// for(let i=1; i<=5; i++){
+//     bag+= i + " ";
+// } 
+
+// console.log(bag)
+
+
+// let bag = "";
+
+// for(let i=1; i<=10; i++){
+//     bag+= i + " ";
+// }
+
+// console.log(bag)
+
+// let sum = 0;
+// for(let i=1; i<=10; i++){
+//     sum+=i;
+// }
+
+// console.log(`the sum of first 10 numbers is ${sum}`)
+
+
+// let product = 1
+// for(let i=1; i<=5; i++){
+//     product*=i;
+// }
+// console.log(`the product of first 5 numbers is ${product}`)
+
+
+// let table = 0;
+// for(let i=1; i<=10; i++){
+//     table = 9*i;
+
+// console.log(`the table of 9 is ${table}`)
+// }
+
+
+// let arr = [10, 20, 30, 40, 50]
+// for(let i=0; i<=arr.length-1; i++){
+//     console.log(arr[i])
+// } 
+
+
+// let str = "CodingGita";
+// for(let i=0; i<=str.length-1; i++){
+//     console.log(str[i])
+// }
+
+// let bag = " ";
+// let str = "CodingGita";
+// for(let i=str.length-1; i>=0; i--){
+//     bag=bag+str[i];
+// }
+// console.log(bag);
+
+
+// let str = "CodingGita";
+// for(let i=0; i<=str.length-1; i++){
+//     if(str[i]==" "){
+//         break;
+// }
+// console.log(str[i])
+// }
+
+
+// let str = "CodingGita";
+//  for(let i=0; i<=str.length-1; i++){
+//      if(str[i]==" "){
+//          continue;
+//  }
+//  console.log(str[i])
+//  }
+
+
+// for(let i = 1; i<=20; i++){
+//     if(i==13){
+//         break;
+//     }
+//     console.log(i)
+// }
+
+
+// for(let i=1; i<=30; i++){
+//     if(i==21){
+//         break;
+//     }
+//     console.log(i)
+// }
+
+
+// for(let i=5; i>=1; i--){
+//     console.log(i)
+// }
+
+
+// let bag = " "
+
+// for(let i=10; i>=1; i--){
+//     bag+= i + " "
+// console.log(i)
+// }
+
+
+// for(i=20; i>=2; i--){
+//     console.log(i)
+// }
+// let product = 0;
+// for(let i=80; i>=8; i--){
+//     if(i%8==0){
+//     console.log(i)
+//     }
+// }
+
+
+// let bag = ""
+// for (let i = 0; i <= 5; i++) {
+//     bag += "*"
+// }
+// console.log(bag)
+
+// for (let j = 1; j <= 5; j++) {
+//     let row = "";
+//     for (let i = 1; i <= 5; i++) {
+//         row += "* ";
+//     }
+//     console.log(row);
+// }
+
+
+// for(let j = 1; j<=5; j++){
+//     let row ="";
+//     for(let i=1; i<=5; i++){
+//         row += i;
+//     }
+//     console.log(row)
+// }
+
+
+// for(let j=1; j<=5; j++){
+//     let row ="";
+//     for(let i=1; i<=j; i++){
+//         row +="*"
+//     }
+//     console.log(row)
+// }
+
+
+// for(let j=1; j<=5; j++){
+//     let row ="";
+//     for(let i=1; i<=j; i++){
+//        row+=i+ " "
+//     }
+//     console.log(row)
+// }
+
+// let matrix = [
+//     [1, 2, 3],
+//     [4, 5, 6],
+//     [7, 8, 9]
+// ];
+// console.log(matrix[0])
+// let bag = "";
+// for (let i = 0; i < mat.length; i++) {
+// for (let i = 0; i < matrix[0].length; i++) {
+//         bag += mat[i][j] + " ";
+//     }
+//     bag += "n";
+// }
+// console.log(bag);
+
+// let digits = [3, 2, 1, 4, 5, 6, 9, 8, 7];
+
+// let result = "";
+
+// for (let i = 0; i < 3; i++) {
+//   for (let j = 0; j < 3; j++) {
+//     result += digits[i * 3 + j];
+//   }
+// }
+
+// console.log(result);
+
+
+// let bag = ""
+// for(let i=1; i<=5; i++){
+//     bag += "*"
+// for(let j=1; j<=5; j++){
+
+// }
+// console.log(bag)
+// }
+
+
+// for (let i = 1; i <= 5; i++) {
+//     let bag = "";
+//     for (let j = 1; j <= 5; j++) {
+//         if (j === 1 || j === i || i === 5) {
+//             bag += "* ";
+//         } else {
+//             bag += "  ";
+//         }
+//     }
+//     console.log(bag);
+// }
+
+
+// for(let i=1;i<=5;i++){
+//     let bag="";
+//     for(let j=1;j<=i;j++){
+//         bag+= i + " "
+//     }
+//     console.log(bag)
+// }
+
+
+// for (let i = 1; i <= 4; i++) {
+//   let row = "";
+//   for (let j = 1; j <= i; j++) {
+//     row += j;
+//   }
+//   console.log(row);
+// }
+
+//  for (let i = 1; i <= 5; i++) {
+//    let bag = "";
+//    for (let j = 1; j <= i; j++) {
+//      bag += j;
+//    }
+//    console.log(bag);
+//  }
+
+
+//  for (let i = 5; i >= 1; i--) {
+//   let bag = "";
+
+//   for (let j = i; j >= 1; j--) {
+//     bag += j + " ";
+//   }
+
+//   console.log(bag);
+// }
+
+
+// let matrix = [
+//     [100,200,300],
+//     [400,500,600],
+//     [700,800,900]
+// ]
+// console.log(matrix[1][1]);
+
+
+// let i=1;
+// while(i<=5){
+//     console.log(i);
+//     i++
+// }
+
+
+// let i=5;
+// while(i>=1){
+//     console.log(i);
+//     i--
+// }
+
+
+// let i = 1;
+// let sum = 0;
+// while(i<=10){
+//     sum+=i;
+//     i++;
+// }
+// console.log(sum)
+
+
+// let num = 1234;
+// let reverse = 0;
+
+// while (num > 0) {
+//     let lastdigit = num % 10;
+//     num = Math.floor(num / 10);
+//     reverse = (reverse * 10) + lastdigit;
+// }
+
+// console.log(reverse);
+
+
+// let a = [1, 22, 33, 49, 5];
+// let max = -Infinity;
+// for (let i = 0; i < a.length; i++) {
+//     if (a[i] > max) {
+//         max = a[i];
+//     }
+// }
+// console.log(max);
+
+// let secondLargest = -Infinity;
+// for (let i = 0; i < a.length; i++) {
+//     if (a[i] !== max && a[i] > secondLargest) {
+//         secondLargest = a[i];
+//     }
+// }
+// console.log(secondLargest);
+
+
+// let num = 99;
+// let binary = "";
+
+// for (let i = 0; num > 0; i++) {
+//     binary = (num % 2) + binary;
+//     num = Math.floor(num / 2);
+// }
+
+// console.log(binary);
+
+
+// let fibseries = "0 1 ";
+// let a=0;
+// let b=1;
+// for(let i=3; i<=20; i++){
+//     let c=a+b;
+//     fibseries += c+" ";
+//     a=b
+//     b=c
+// }
+// console.log(fibseries)
+
+
+// let r = 5;
+// for (let i = 1; i <= r; i++) {
+//     let bag = "";
+
+//     for (let j = 0; j < r - i; j++) {
+//         bag += " ";
+//     }
+
+//     for (let j = 1; j <= i; j++) {
+//         bag += j ;
+//     }
+
+//     console.log(bag);
+// }
+
+
+// function greet(){
+//     return "welcome to codinggita"
+// };
+
+// console.log(greet());
+
+
+// function greet(name){
+//     return "welcome to codinggita, "+name;
+// };
+
+// console.log(greet("Ayush"))
+
+
+// function product(a,b){
+//     return a*b;
+// };
+
+// multiply(7,5)
+
+
+// function fullname(first,last){
+//     return "first+ " +last 
+// };
+
+// console.log("het patel")
+
+
+// function even(num){
+//     return num%2==0
+// }
+// console.log(even(4))
+
+
+// function isEven(num){
+//     if(num%2==0){
+//         return true
+//     }else{
+//         return false
+//     }
+// };
+
+// console.log(isEven(7))
+
+
+// function iseven(num){
+//     return(num%2==0)
+// }
+// console.log(iseven(8))
+
+
+// function greet(){
+
+// };
+
+// let x = greet();
+// console.log(x)
+
+
+
+// // METHOD 1
+// function average(x,y){
+//     return (x+y)/2
+// }
+// let result=average(22,14);
+// console.log(result)
+// // METHOD 2
+// function avg(x,y){
+//     let res=(x+y)/2
+//     return res
+// }console.log(average(10,20))
+
+// // FUNCTIONAL SCOPE
+// function showMark(){
+//     let marks=79;
+//     console.log(marks);
+// }
+// showMark();
+// // console.log(marks) ==>This Leads to create Error because ,we can't write outside the function in function scope
+
+// // GLOBAL SCOpe
+// let mark=79;  //Variable is Assigned Outside the function
+// function showMarks(){
+//     console.log(mark)   //It can Be Written Either Inside the Functions Or Outside The Function
+// }
+// showMarks()
+// console.log(mark)  //Either Inside Or Outsiode The Funcrtion ,IT Doesn't Lead To an Error.
+
+// //QUESTION_3
+// function displayAge(){
+//     let age = 23;
+//     return age
+// }console.log(displayAge())
+
+
+// // Write a function that calculates total marks and average for a student.
+
+// function totalMarks(name,a,b,c,d){
+//     let total=a+b+c+d;
+//     let average=(a+b+c+d)/3
+//     average=average.toFixed(1)
+//     return `The Total Marks of ${name} is ${total} and his Average is ${average}`
+// }
+// console.log(totalMarks("Adarsh",98,78,81,93))
+// console.log(totalMarks("Anand",96,81,83,88))
+
+// // Write a function reportCard(name, m1, m2) that returns the student’s name, total, and average.
+
+// function reportCard(name,m1,m2){
+//     let sum=m1+m2
+//     let avg=(m1+m2)/2
+//     return `Name:${name}\n\tTotal Marks:${sum}\n\tAverage:${avg}`
+// }
+// console.log(reportCard("Adarsh Anand",79,93))
+// console.log(reportCard("Rohan Kumar",91,83))
+// console.log(reportCard("Rohit Sharma",81,93))
+
+// // Write a function checkPass(aver) that returns "Pass" if average ≥40, otherwise "Fail"
+// function checkPass(aver){
+//     if(aver>=40){
+//         return "Pass"
+//     }else{
+//         return "Fail"
+//     }
+//     // OR Use Ternery Operator
+//     // aver>=40?return "Pass":"Fail"
+// };
+// let ans=checkPass(56)
+// console.log(ans)
+
+// // Create A Function studentReport(name, m1, m2) and contains a inner function ,total to calculate the total marks
+
+// function studentReport(name,m1,m2){
+//     function Total(m1,m2){
+//         return m1+m2
+//     };
+//     let totalMarks=Total(m1,m2)
+//     return `The Total Marks Obtain By the Student is ${totalMarks}`
+// };
+// console.log(studentReport("Adarsh Annad",98,87))
+
+
+// // Write a function main that contains another function helper which returns "Helper function called". Call helper from inside main and return its result.
+
+// function main(){
+//     function helper(){
+//         return "Helper Function Called"
+//     };
+//     let final=helper();
+//     return final
+// }
+// console.log(main())
+
+// // Write a function processMarks(m1, m2) that has an inner function sum to add the two marks and returns the total.
+// function processMarks(){
+//     function sum(q,w){
+//         let addition=q+w
+//         return addition
+//     }
+//     let Ans=sum(112,342)
+//     return Ans
+// }
+// console.log(processMarks())
+
+
+// function sumofthree(a, b, c){
+//     let sum = a+b+c;
+//     return sum
+// }
+
+// let result = sumofthree(10, 20, 30)
+// console.log(result)
+
+
+// let x = 10;
+// function myfunc(){
+//     console.log(x);
+// };
+// myfunc();
+// console.log(x)
+
+
+// function studentreport(name, m1, m2, m3){
+//     let total = m1+m2+m3;
+//     let avg = total/3;
+//     return "the student "+name+" geting a totalmarks = " + total + " and an average = "+avg
+// }
+
+// let result = studentreport("het", 87,90,98);
+// console.log(result)
+
+
+// function checkpass(avg){
+//     if (avg>=40){
+//         return "pass"
+//     }else{
+//         "fail"
+//     }
+// };
+// let result = checkpass(78);
+// console.log(result)
+
+
+
+// function abc(){
+//     var name = "abhijeet";
+// };
+// abc()
+// console.log(name)
+
+
+// for(var i=0; i<=5; i++){
+//     console.log(i)
+// }
+
+// console.log(i)
+
+
+// function sample(){
+//     let name = "suraj"
+//     console.log(name)
+// }
+// sample()
+// console.log(name)
+
+
+// function runloops(){
+//     for(var i=1; i<=5; i++){
+//         console.log(i);
+//     }
+//     console.log(i);
+// };
+// runloops();
+// console.log(i); // var is functional scoop
+
+
+
+// console.log(x)  //ref error => cannot access 'x' before initiallization 
+
+//var => hoisted with undefined;
+//let, const => hoisted in TDZ;
+
+// // TDZ => (temporary dead zone)
+
+
+
+// greet()
+
+// let greet = function(){
+//     console.log("good evening")
+// };
+
+
+
+// let x = 5;
+// function outer(){
+//     let y = 10;
+//     function inner(){
+//         let z = 15;
+//         console.log(z);
+//         console.log(y);
+//         console.log(x);
+//     }
+//     inner()
+// }
+// outer();
+
+
+// let a = 100;
+// function test(){
+//     let a = 200;
+//     console.log(a)
+// }
+// test()
+// console.log(a)
+
+// // A local variable can override or hide a global variable with the same name.
+
+
+
+// var score = 50;
+
+// function test(){
+//     score = 90;
+//     console.log(score);
+// }
+
+
+// test()
+// console.log(score);
+
+
+
+// const score = 50;
+
+//  function test(){
+//      score = 90;
+//      console.log(score);
+//     }
+
+
+//  test()
+//  console.log(score);
+
+
+
+// let arr = [100, 200, 300, 400, 500];
+
+
+// let arr = [100, 200, 300, 400, 500];
+// let slicedArr = arr.slice(1,5);
+// console.log(slicedArr);
+// console.log(arr);
+
+
+
+// let arr = [5,10,15,20,25,30,35]
+// console.log(arr.slice(2,6))   
+
+
+// let arr = ["subhash", "anil", "santosh", "sachin", "anand"]
+// let newStr = arr.toString();
+// console.log(newStr); // Output: subhash,anil,santosh,sachin,anand
+
+
+// let matrix = [
+//     [1, 2, 3],
+//     [4, 5, 6],
+//     [7, 8, 9]
+// ];
+// console.log(matrix[1][0]);
+// console.log(matrix[2][1]);
+
+
+
+//  let matrix = [
+//      [1, 2, 3],
+//     [4, 5, 6],
+//      [7, 8, 9]
+//  ];
+// for (let i = 0; i < matrix[0].length; i++) {
+//     console.log(matrix[2][i]);
+// }
+
+
+
+// const arr = [
+//     [95, 85, 75],
+//     [88, 92, 80],
+//     [70, 78, 90]
+// ]
+
+// for(let i=0; i<=arr.length-1; i++){
+//     console.log(arr[1][i])
+// }
+
+
+// const arr = [
+//      [95, 85, 75],
+//      [88, 92, 80],
+//      [70, 78, 90]
+// ]
+
+// for(let i=0; i<=arr.length-1; i++){
+//     console.log(arr[2][i])
+// }
+
+
+// const arr = [
+//       [95, 85, 75],
+//       [88, 92, 80],
+//       [70, 78, 90]
+// ]
+// for(let i=0; i<arr.length; i++){
+//     console.log(arr[i][0])
+// }
+
+
+// const arr = [
+//        [95, 85, 75],
+//        [88, 92, 80],
+//        [70, 78, 90]
+// ]
+// for(let i=0; i<arr.length; i++){
+//     console.log(arr[i][1])
+// }
+
+
+// const arr = [
+//     [95, 85, 75,],
+//     [88, 92, 80,],
+//     [70, 78, 90],
+//     [65, 75, 85]
+// ];
+// for(let i=0; i<arr.length; i++){
+//     console.log(arr[i][0])
+// }
+
+
+
+// const arr = [
+//     [95, 85, 75,],
+//     [88, 92, 80,],
+//     [70, 78, 90],
+//     [65, 75, 85]
+// ];
+// for(let i=0; i<arr.length; i++){
+//     console.log(arr[i][2])
+// }
+
+
+// const arr = [
+//     [95, 85, 75,],
+//     [88, 92, 80,],
+//     [70, 78, 90]
+// ];
+// for(let i=0; i<arr.length; i++){
+//     console.log(arr[1][i])
+// }
+
+
+// const marks = [
+//     [95, 85, 75],
+//     [88, 92, 80],
+//     [70, 78, 90]
+// ];
+
+// for (let i = 0; i < marks.length; i++) {
+//     let studentMarks = marks[i];
+//     let total = studentMarks[0] + studentMarks[1] + studentMarks[2];
+//     let avg = total / 3;
+//     console.log("student " + (i + 1) + " getting an average = " + avg + " & getting a total marks = ", total);
+// }
+
+
+
+// let arr = [96, 90, 78, 87, 88];
+// let highest = arr[0];
+// let lowest = arr[0];
+// for (const marks of arr) {
+//     highest = Math.max(highest, marks);
+//     lowest = Math.min(lowest, marks);
+// }
+// console.log(highest);
+// console.log(lowest);
+
+
+// let arr = [96, 90, 78, 87, 88];
+// let highest = arr[0];
+// let lowest = arr[0];
+// let sum = 0;
+
+// for (let i = 0; i < arr.length; i++) {
+//     let marks = arr[i];
+//     sum += marks;
+//     if (marks > highest) {
+//         highest = marks;
+//     }
+//     if (marks < lowest) {
+//         lowest = marks;
+//     }
+// }
+
+// let avg = sum / arr.length;
+// console.log(highest);
+// console.log(lowest);
+// console.log(sum);
+// console.log(avg);
+
+
+// const codingGitaStudents = [
+//     ["Jenil", [85, 90, 92]],
+//     ["Mahir", [78, 80, 75]],
+//     ["Yashvi", [88, 92, 89]]
+// ];
+
+// for(let i=0; i<= codingGitaStudents.length-1; i++){
+//     let studentName = codingGitaStudents[i][0];
+//     let studentMarks = codingGitaStudents[i][1];
+//     let total=0
+//     for(let j=0; j<=studentMarks.length-1 ; j++){
+        
+//         total += studentMarks[j];
+//     }
+    
+//     let avg = total/studentMarks.length;
+//     console.log("Name:", studentName );
+//     console.log("Marks: ", studentMarks[0], studentMarks[1], studentMarks[2]);
+//     console.log("Total: ", total );
+//     console.log("Avearge :", avg );
+// }
+
+
+// let arr = [10, 20, 30];
+// arr.push(40);
+// console.log(arr);
+
+
+// let arr = [10, 20, 30];
+// console.log(arr.push(40,45));
+// console.log(arr);
+
+
+// const names = ["Adarsh", "Anand", "Rohan", "Rohit"];
+// console.log(names.sort())
+
+// const scores = [10, 5, 20, 15];
+// scores.sort();
+// console.log(scores);
+
+// const arr = [2, 5, 3, 2, 10];
+// arr.sort();
+// arr.sort(function(a, b){return a-b});
+// arr.sort((a, b) => a - b);
+// console.log(arr);
+
+
+
+// const arr = ["het", "akhilesh", "lavya", "pratham", "yug", "harsh"];
+// arr.sort();
+// console.log(arr);
+
+// const arr = [10, 20, 30, 40, 50];
+// let str=arr.join("-");
+// console.log(str);
+
+
+
+// const a1=[1, 2, 3];
+// const a2=[4, 5, 6];
+// let res = a1.concat(a2);
+// console.log(res);
+
+
+
+// const a1 = [10, 20, 30, 40, 50];
+// const a2 = [60, 70, 80, 90, 100];
+// const a3 = [110, 120, 130, 140, 150];
+// let res = a1.concat(a2, a3);
+// console.log(res);
+
+
+
+// const arr = [1, 2, 3];
+// arr.fill(0);
+// console.log(arr);
+
+
+// let arr = [2, 3, 5, 6, 11, 13, 17];
+// let slicedArr = arr.slice(4,7);
+// console.log(slicedArr, arr)
+
+
+
+// const superheros = ["spiderman", "thor", "ironman", "hulk", "bheem"]
+// let slicedArr = superheros.slice(1,4);
+// console.log(slicedArr)
+
+
+
+// const student ={
+//     name: "Het",
+//     age: 18,
+//     isStudent: true,
+//     college: "SU",
+//     marks: [98,85,77,95],
+//     address: {
+//         city: "ahmedabad",
+//         pin:123345
+//     },
+//     greet: function(){
+//         return "Hello Everyone!"
+//     }
+// }
+
+// console.log(student)
+
+
+
+
+// let name = "michael"
+// let age = 18;
+// let marks = 88;
+
+
+// const student = {
+//     name: "Michael",
+//     marks: 88
+// }
+
+
+// let profile = new Object();
+// profile.name= "aryan";
+// profile.age = 21
+// console.log(profile)
+
+
+
+// Isstudent = new Object();
+// student.name = "Arnav";
+// student.age =22;
+// student.coarse = "CSE"
+// console.log(student)
+
+
+
+// const student = {
+//     name: "ajit",
+//     age: 21,
+//     email: "ajit13@gmail.com",
+//     "last name": "gupta",
+//     course: "cse"
+// };
+
+// console.log(student.name);
+// console.log(student.age);
+// console.log(student["course"])
+// console.log(student["last name"])
+// let key = "email";
+// console.log(student[key])
+
+
+
