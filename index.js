@@ -1393,3 +1393,14 @@
 // console.log(product.colors[1]);
 
 
+const cart = [
+    {name:"samsung tv", price: 35000},
+    {name:"iphone 14", price: 120000},
+    {name: "lg fridge", price: 45000},
+]
+
+// console.log(cart[1].name, cart[1].price)
+
+for(let i=0; i<=cart.length-1; i++){
+    console.log(cart[i].name,"=>", cart[i].price)
+}
