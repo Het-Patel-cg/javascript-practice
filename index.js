@@ -1393,14 +1393,65 @@
 // console.log(product.colors[1]);
 
 
-const cart = [
-    {name:"samsung tv", price: 35000},
-    {name:"iphone 14", price: 120000},
-    {name: "lg fridge", price: 45000},
-]
 
-// console.log(cart[1].name, cart[1].price)
 
-for(let i=0; i<=cart.length-1; i++){
-    console.log(cart[i].name,"=>", cart[i].price)
-}
+// const cart = [
+//     {name:"samsung tv", price: 35000},
+//     {name:"iphone 14", price: 120000},
+//     {name: "lg fridge", price: 45000},
+// ]
+
+// // console.log(cart[1].name, cart[1].price)
+
+// for(let i=0; i<=cart.length-1; i++){
+//     let product = cart[i];
+//     console.log(product.name,"=>", product.price)
+// }
+
+
+
+// const student = [
+//     {name: "Het", marks: 98},
+//     {name: "Anand", marks: 85},
+//     {name: "Rohan", marks: 77}, 
+// ]
+
+// for(let i=0; i<=student.length-1; i++){
+//     let studentData = student[i];
+//     console.log(studentData.name, studentData.marks)
+// }
+
+
+
+
+// const book = {
+//     name: "The Great Gatsby",
+//     author: "F. Scott Fitzgerald",
+// }
+
+// const books = [
+//     {name: "Harry Potter", author: "J.K. Rowling"},
+//     {name: "To Kill a Mockingbird", author: "Harper Lee"},
+//     {name: "The alchemist", author: "Paulo Coelho"}, 
+// ]
+
+
+// for(let i=0; i<=books.length-1; i++){
+//     let bookData = books[i];
+//     console.log(bookData.name, "=>", bookData.author)
+// }
+
+
+
+
+// const profile = {
+//     username: "hetpatel",
+//     password: "het123",
+//     age: 18,
+// }
+
+// console.log("address" in profile)
+// console.log("username" in profile)
+
+
+
