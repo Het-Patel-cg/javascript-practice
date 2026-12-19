@@ -1346,3 +1346,561 @@
 
 
 
+// const person = {};
+// person.name = "Akshit"
+// person.age = 25;
+// person["city"]="Kalol"
+// person["full name"]
+// console.log(person)
+
+
+
+
+// const data ={
+//     name: "Het",
+//     age: 18,
+//     course: "CSE",
+// }
+// for(const key in data){
+//     console.log(key, "=>", data[key])
+// }
+
+
+
+// const student = {
+//     name: "Het",
+//     age: 18,
+//     course: "CSE",
+//     marks: [98, 85, 77, 95],
+// }
+// for(const key in student){
+//     console.log(key, "->", student[key])
+// }    
+
+
+// const product = {
+//     name: "Samsung Galaxy S26 Ultra",
+//     colors : [
+//         "black",
+//         "violet",
+//         "blue"
+//     ],
+//     manufacturer: {
+//         name: "Samsung Electronics",
+//         country: "South Korea"
+//     }
+// };
+// console.log(product.colors[1]);
+
+
+
+
+// const cart = [
+//     {name:"samsung tv", price: 35000},
+//     {name:"iphone 14", price: 120000},
+//     {name: "lg fridge", price: 45000},
+// ]
+
+// // console.log(cart[1].name, cart[1].price)
+
+// for(let i=0; i<=cart.length-1; i++){
+//     let product = cart[i];
+//     console.log(product.name,"=>", product.price)
+// }
+
+
+
+// const student = [
+//     {name: "Het", marks: 98},
+//     {name: "Anand", marks: 85},
+//     {name: "Rohan", marks: 77}, 
+// ]
+
+// for(let i=0; i<=student.length-1; i++){
+//     let studentData = student[i];
+//     console.log(studentData.name, studentData.marks)
+// }
+
+
+
+
+// const book = {
+//     name: "The Great Gatsby",
+//     author: "F. Scott Fitzgerald",
+// }
+
+// const books = [
+//     {name: "Harry Potter", author: "J.K. Rowling"},
+//     {name: "To Kill a Mockingbird", author: "Harper Lee"},
+//     {name: "The alchemist", author: "Paulo Coelho"}, 
+// ]
+
+
+// for(let i=0; i<=books.length-1; i++){
+//     let bookData = books[i];
+//     console.log(bookData.name, "=>", bookData.author)
+// }
+
+
+
+
+// const profile = {
+//     username: "hetpatel",
+//     password: "het123",
+//     age: 18,
+// }
+
+// console.log("address" in profile)
+// console.log("username" in profile)
+
+
+
+// const profile = {
+//     username: "hetpatel",
+//     password: "het123",
+//     age: 18,
+// }
+
+// let keys = Object.keys(profile);
+// console.log(keys)
+
+
+
+
+// let obj1 ={
+//     name: "het"
+// }
+
+// let obj2 = obj1;
+// console.log(obj1==obj2)
+
+
+
+// let a = 10;
+// let b = 20;
+// b=15;
+// console.log(b)
+
+
+
+// let a = {
+//     age:20
+// }
+// let b = a;
+// b.age=30;
+// console.log(a)
+
+
+// let a = [1, 2, 3];
+// let b = a;
+// b[1] = 99
+// console.log(a)
+
+
+
+// let user1 = {
+//     name: "Het",
+//     age: 18
+// } 
+
+// let user2=user1
+// console.log((user2=user1))
+
+
+
+
+// var student1 = {
+//     name: "Het",
+//     age: 18
+// };
+
+// var student2 = student1;
+// student2["mobile number"]=9712166116;
+// student2.name = "Virat"
+// console.log(student1)
+
+
+
+// const countries1 =["india", "england", "australia", germany]
+// const countries2=countries1
+// countries2[1]="greece"
+// console.log(countries1)
+
+
+// let s1 = {
+//     name: "gautam"
+// }
+
+// let s2={}
+// s2.name = "het"
+// console.log(s1)
+
+
+
+// const s1 = {name: "Adarsh", marks:35}
+// const s2 = {age:22}
+// const s3 = Object.assign(s1,s2);
+// console.log(s3)
+
+
+
+// const ord1 = [
+//     {name: "laptop", price: 50000, quantity: 1},
+//     {name: "mouse", price: 500, quantity: 2}
+// ];
+// const ord2 = [
+//     {name: "mobile", price: 20000, quantity: 2},
+//     {name: "headphone", price: 2000, quantity: 1}
+// ];
+
+// const total = [...ord1, ...ord2].reduce(
+//     (sum, item) => sum + item.price * item.quantity,
+//     0
+// );
+// console.log(total);
+
+
+
+
+// function test(){
+//     try{
+//         return (username):
+// }catch(err){
+//   return (err.message)
+// }finally{
+//     console.log("task completed")
+// }
+// console.log("end")
+// }
+// console.log(test())
+
+
+// let num =10;
+// let den=0
+// try {
+//     if(den==0){
+//         throw "can not divivde a numerator by zero"
+//     }
+// }
+
+
+
+// let arr = [1, 4, 9, 16, 25];
+
+// arr.forEach((ele, idx, arr)=>{
+//     console.log(ele**(1/2))
+// })
+
+
+
+
+// let arr = [1, 4, 9, 16, 25];
+
+// arr.forEach((ele, idx, arr) => {
+//     console.log("the number " + (idx + 1) + " is having a square root => " + ele ** (1 / 2));
+// });
+
+
+
+
+// let prices = [100, 200, 300, 400]
+
+
+// prices.forEach((ele,index,arr)=>{
+//     arr[index]=ele-ele*0.10
+// })
+
+// console.log(prices)
+
+
+
+
+// let colors =["red", "green", "yellow"];
+// colors.forEach(colors=>console.log(color))
+
+
+
+// let arr = [1,2,3,4];
+// let newArr=arr.forEach(num=>{
+//     return num*2
+// });
+// console.log(newArr)
+
+
+
+// const nums = [1,4,9,16,25];
+// let squaresArr = nums.map((num, index, arr) => {
+//     return Math.sqrt(num);
+// });
+
+
+
+// let students = ["aman", "amar", "amit", "aditya"]
+// students.map(student=> student.toUpperCase())
+// console.log(data)
+
+
+
+
+// let cart = {
+//     products:[
+//         {name:"redmi note 7 pro", price:25000, rating : 7.8},
+//         {name:"samsung tv", price:33000, rating:9.0},
+//         {name:"lg fridge", price:30000, rating:9.3}
+
+//     ]
+// }
+// cart.products.forEach((ele,index,arr)=>{
+//     console.log("the product", indexc+1, "has a price", ele.price)
+// })
+
+
+
+// const marks = [95, 98, 77];
+// let [math, chemistry, physics]= marks;
+// console.log(math, physics)
+
+
+
+
+// let data = [undefined, "123"]
+// let [role ="Guest", password]=data;
+// console.log(role,password)
+
+
+
+
+// let marks = [90, undefined, 77];
+// let [m1=0,m2=0,m3=0]=marks;
+// console.log(m1,m2,m3)
+
+
+// let maths = 90;
+// let chem = 88;
+// [chem,maths]=[maths,chem]
+// console.log(maths,chem)
+
+
+
+// const students = ["ved", "het", "dev", "aman", "aditya"]
+// let[s1,s2,...lab3]=students;
+// console.log(lab3,s2,s1)
+
+
+
+
+// const students = {
+//     name: "het",
+//     age:19,
+//     branch: "cse"
+// }
+
+// let {name,branch,age,address}=students;
+// console.log(name, age,branch, address)
+
+
+
+// const car = {
+//     name: "bmw",
+//     model: "m4",
+//     year: 2023
+// }
+
+// let {year, name} = car;
+// console.log(year, name)
+
+
+
+
+// let user = {
+
+// }
+
+// const {name: username, age, admin: isadmin}= user
+// console.log(username, age)
+
+// let m1 = 90;
+// let m2 = 95;
+// let total = m1+m2;
+// console.log(`the student gets a ${total}`)
+
+
+
+
+// let subjects = ["HTML", "CSS", "JS"];
+// let techStacks=[...subjects]
+// console.log(subjects,techStacks);
+
+
+
+// let a=[2,3,5];
+// let a2=[13,17,11,19];
+// let mergedarr = [...a, ...a2]
+// console.log(mergedarr)
+
+
+
+// let fruits =['apple', 'banana', 'kiwi'];
+// fruits = ["coconut", ...fruits,"orange", "pineapple"]
+// console.log(fruits)
+
+
+
+// let studentname = "het";
+// let studnetnameArr=[...studentname];
+// console.log(studnetnameArr)
+
+
+
+
+
+// const getResults=(m1, m2, m3) =>{
+//     console.log(`the students geta amarks as ${marks.join(",")}`)
+// }
+
+// let marks=[90,98,96];
+// console.log(...marks)
+
+
+
+
+// console.log("Hello, World!");
+//Enhanced Object Literals (ES6)
+
+// let student = {
+//     key 
+// }
+//ES6 to make object creation shorter, cleaner, and more expressive, They reduce repetitive syntaxand allow more dynamic object construction.
+
+//A]  Property Shorthand
+
+// let name = "adarsh";
+// let age = 21;
+// let city = "Ahemdabad"
+
+// const  student ={name,age,city}
+// console.log(student)
+// let username ="daksh khandelwal";
+// let age =19;
+// let address = "Kalol,Gandhinagar"
+// const user = {
+//     username,
+//     age,
+//     city:address.split(", ")[0]
+// }
+// console.log(user)
+
+// function createCars(brand,model,type){
+//     return{brand,model,type};
+// }
+// let car1 = createCars("Toyato","Fortuner","Petrol");
+// let car2 = createCars("Tata","Nexon","Diesel");
+// console.log(car1,car2)
+
+
+//B] Method Shorthand
+// const student = {
+//     name:"Aman",
+//     userInfo:function(){   // Method
+//         return `Hi , I am ${this.name}`
+//     }
+// }
+// console.log(user.userInfo());
+//3]. Computed Property Names =>>
+
+//a] using variables
+
+// let key = "age"
+// let key2 ='city'
+// const student ={
+//     name:"Ankiet",
+//     [key]:21, //comp prop names using variables
+//     [key2] :"Kalol"
+// }
+// console.log(student)
+
+// form submission
+//3]. Computed Property Names =>>
+
+//a] using variables
+
+// let key = "age"
+// let key2 ='city'
+// const student ={
+//     name:"Ankiet",
+//     [key]:21, //comp prop names using variables
+//     [key2] :"Kalol"
+// }
+// console.log(student)
+
+// // form submission 
+// //3]. Computed Property Names =>>
+
+// //a] using variables
+
+// let key = "age"
+// let key2 ='city'
+// const student ={
+//     name:"Ankiet",
+//     [key]:21, //comp prop names using variables
+//     [key2] :"Kalol"
+// }
+// console.log(student)
+// b] using expressions =>
+// let no =1;
+// let cafe = {
+//     ["menu_no_"+(n)]:"Burger",
+//     ["menu_no_2"+(n+1)]:"Pasta",
+//     ["menu_no_"+(n+2)]:"Pizza"
+// }
+// console.log(cafe)
+// let giveKey =()=>{}
+
+// const student ={
+//     name:"Ayush",
+//     [giveKey()]:19,
+//     city:"Kalol" 
+// }
+// console.log(student)
+
+
+
+
+
+// let name = "Vivek";
+// let age =20;
+// let field1 ="username";
+// let field2 ="email";
+// let getFieldName =()=>{
+//     let field3="password";
+//     return field3
+// }
+// const formData ={
+//     name,
+//     age,   // prop shorthand
+//     [field1]:"Vivek325",
+//     [field2]:"Vivek@gmail.com",
+//     [getFieldName()]:"Vivek$325",   //comp prop names
+//     submit(){
+//         return'Form Submitted!' // method shorthand
+//     }
+// }
+// console.log(formData ,formData.submit())
+
+
+
+
+// const PI=3.14;
+
+// function greet(){
+
+// }
+
+// function addition(a,b){
+//     console.log(a+b)
+// }
+
+// export {greet, addition};
+// export default PI;
+
+
