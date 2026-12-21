@@ -1904,3 +1904,37 @@
 // export default PI;
 
 
+// class student{
+//     constructor(name, age, city){
+//         this.name = name;
+//         this.age = age;
+//         this.city = city;
+//     }
+//     introduce(){
+//         console.log(`hi I am ${this.name}`)
+//     }
+// }
+
+
+
+// let s1 = new student("het", 18, "rajkot")
+// console.log(s1.name, s1.city, s1.age)
+// s1.introduce();
+
+
+
+
+// class product{
+//     constructor(name, price){
+//         this.name = name
+//         this.price = price
+//     }
+//     displayDetails(){
+        
+//     }
+// }
+
+
+// let product1 = new product("laptop", 150000);
+// console.log(product1.name, product1.price)
+// product1.displayDetails()
