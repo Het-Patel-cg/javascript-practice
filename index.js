@@ -1938,3 +1938,52 @@
 // let product1 = new product("laptop", 150000);
 // console.log(product1.name, product1.price)
 // product1.displayDetails()
+
+
+
+// class person{
+//     constructor(name, age){
+//         this.name = name;
+//         this.age = age;
+//     }
+//     greet(){
+//         console.log(`hello, i am ${this.name}`)
+//     }
+// }
+
+// class student extends person{
+
+// }
+
+
+// let s1 = new student("het", 18)
+// console.log(s1.name, s1.age)
+// s1.greet()
+
+
+
+
+// class vehicle{
+//     constructor(brand, model){
+//         this.brand=brand;
+//         this.model=model
+//     }
+//     start(){
+//         console.log("vehicle started!!")
+//     }
+// }
+
+// class car extends vehicle{
+//     drive(){
+//         console.log("driver driving car")
+//     }
+// }
+
+// let car1 = new car("tata", "punch");
+// console.log(car1.brand, car1.model)
+// car1.start()
+// car1.drive()
+
+
+
+
