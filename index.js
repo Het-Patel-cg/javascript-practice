@@ -80,8 +80,8 @@
 
 //  let arrivingbefore = 17;
 //  let expected = 20;
-//  let res = arrivingbefore < expected
-//  console.log(res)
+//  let isArrivingBefore = arrivingbefore < expected
+//  console.log(isArrivingBefore)
 
 // let employhour = 4;
 // let workinghour= 4;
@@ -158,7 +158,7 @@
 // if(num %2 ==0){
 //     console.log("even")
 
-//} else{
+// } else{
 //     console.log("odd")
 // }
 
@@ -962,8 +962,8 @@
 
 // console.log(x)  //ref error => cannot access 'x' before initiallization 
 
-//var => hoisted with undefined;
-//let, const => hoisted in TDZ;
+// var => hoisted with undefined;
+// let, const => hoisted in TDZ;
 
 // // TDZ => (temporary dead zone)
 
@@ -1765,14 +1765,14 @@
 
 
 // console.log("Hello, World!");
-//Enhanced Object Literals (ES6)
+// Enhanced Object Literals (ES6)
 
 // let student = {
 //     key 
 // }
-//ES6 to make object creation shorter, cleaner, and more expressive, They reduce repetitive syntaxand allow more dynamic object construction.
+// ES6 to make object creation shorter, cleaner, and more expressive, They reduce repetitive syntaxand allow more dynamic object construction.
 
-//A]  Property Shorthand
+// A]  Property Shorthand
 
 // let name = "adarsh";
 // let age = 21;
@@ -1798,7 +1798,7 @@
 // console.log(car1,car2)
 
 
-//B] Method Shorthand
+// B] Method Shorthand
 // const student = {
 //     name:"Aman",
 //     userInfo:function(){   // Method
@@ -1806,9 +1806,9 @@
 //     }
 // }
 // console.log(user.userInfo());
-//3]. Computed Property Names =>>
+// 3]. Computed Property Names =>>
 
-//a] using variables
+// a] using variables
 
 // let key = "age"
 // let key2 ='city'
@@ -1820,9 +1820,9 @@
 // console.log(student)
 
 // form submission
-//3]. Computed Property Names =>>
+// 3]. Computed Property Names =>>
 
-//a] using variables
+// a] using variables
 
 // let key = "age"
 // let key2 ='city'
@@ -2005,6 +2005,115 @@
 // const m1 = new manager("het", 18, "manager", 50)
 // console.log(m1.teamsize)
 
+
+
+
+// class animal{
+//     makesound(){
+//         console.log("some animals make sound.")
+//     }
+// }
+
+
+// class dog extends animal{
+//     makesound(){
+//         console.log("barks")
+//     }
+// }
+
+
+// class cat extends animal{
+//     makesound(){
+//         console.log("meow")
+//     }
+// }
+
+// let catAnimal = new cat();
+// catAnimal.makesound();
+// new dog().makesound()
+
+
+
+
+// class payment{
+//     processpayment(){
+//         console.log("payment method")
+//     }
+// }
+// class upi extends payment{
+//     processpayment(){
+//         console.log("paytm pr 500 rupe prapt hue")
+//     }
+// }
+
+// class creditcard extends payment{
+//     processpayment(){
+//         console.log("payment recieved")
+//     }
+// }
+
+
+// let m1 = new payment();
+// let m2 = new upi()
+// m1.processpayment()
+// m2.processpayment()
+
+
+// class notification{
+//     send(){
+//         console.log("email notification read")
+//     }
+// }
+
+// class emailnotifications extends notification{
+//     send(){
+//         super.send()
+//         console.log("email notification send..")
+//     }
+// }
+
+// new emailnotifications().send()
+
+// class person{
+//     info(){
+//         console.log("hi, i am person")
+//     }
+// }
+
+// class employee extends person{
+//     details(){
+//         console.log("hi, i am employee")
+//     }
+// }
+
+// class manager extends person{
+//     details(){
+//         console.log("hi, i am manager")
+//     }
+// }
+// new manager().info()
+
+
+
+
+// class person{
+//     constructor(name, age){
+//         this.name = name;
+//         this.age = age;
+//     }
+// }
+
+// class employee extends person{
+//     constructor(name, age, employeeid, salary){
+//         super(name, age)
+//         this.employeeid = employeeid;
+//         this.salary = salary;
+//     }
+// }
+
+
+// console.log(new employee("vikrant", 35, 101,120000).salary)
+// console.log(new employee("vikrant", 35, 101, 120000).name)
 
 
 
