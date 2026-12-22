@@ -1987,3 +1987,24 @@
 
 
 
+// class parent{
+//     constructor(name, employeeID, department){
+//         this.name=name;
+//         this.employeeID=employeeID;
+//         this.department=department;
+//     }
+
+// }
+// class manager extends employee{
+//     constructor(name, employeeID, department, teamsize){
+//         this.teamsize=teamsize;
+//     }
+
+// }
+
+// const m1 = new manager("het", 18, "manager", 50)
+// console.log(m1.teamsize)
+
+
+
+
