@@ -2117,3 +2117,40 @@
 
 
 
+
+// console.log("program started")
+// setTimeout(()=>{
+//     console.log("task completed")
+// },3000)
+// console.log("running")
+
+
+
+// console.log("program started")
+// setTimeout(()=>{
+//     console.log("task completed")
+// },0)
+// console.log("program ended")
+
+
+
+
+
+// setTimeout(function(){
+//     console.log("student details recieved")
+// },3000)
+// console.log("loading students details")
+
+
+
+
+// let count = 1
+// let timer = setInterval(()=>{
+//     console.log(count)
+//     if(count == 0){
+//         clearInterval(t)
+//         count--;
+//            clearInterval(countdown)
+
+//     }
+// },1000)
