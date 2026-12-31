@@ -2112,7 +2112,7 @@
 // }
 
 
-// console.log(new employee("vikrant", 35, 101,120000).salary)
+// console.log(new employee("vikrant", 35, 101, 120000).salary)
 // console.log(new employee("vikrant", 35, 101, 120000).name)
 
 
@@ -2154,3 +2154,54 @@
 
 //     }
 // },1000)
+
+// function greet(name, callback){
+//     console.log("hello", name+"!");
+//     callback();
+// }
+
+// function afterGreet(){
+//     console.log("bye")
+// }
+// greet("Het", afterGreet);
+
+
+// function A(){
+//     let start = Date.now();
+//     while(Date.now()-start<=3000){
+
+//     }
+//     console.log("Welcome!")
+// }
+
+// function B(cb){
+//     console.log("Good morning")
+//     cb()
+// }
+
+// B(A)
+
+
+
+// [1, 2, 3, 4].forEach(function(ele){
+//     console.log(ele**2)
+// })
+
+
+
+// setTimeout(function(){
+//     console.log("hi folks!, good morning")
+// }, 3000);
+
+// setInterval(function(){
+//     console.log("hello")
+// }, 1000)
+
+// function calculator(a,b,callback){
+//     console.log("the 2 number are:", a, b)
+//     callback(a, b);
+// }
+// let add = (x,y) => console.log(x+y);
+// let multiplication = (x,y) => console.log(x*y)
+// calculator(10,20, add);
+// calculator(10,20, multiplication)
