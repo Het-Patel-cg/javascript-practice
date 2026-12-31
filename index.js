@@ -2205,3 +2205,15 @@
 // let multiplication = (x,y) => console.log(x*y)
 // calculator(10,20, add);
 // calculator(10,20, multiplication)
+
+
+
+// let filArr = ['a', 'e', 'c', 'o'].filter(function(char){
+//     if(char=="a" || char =="e" || char == "i" || char == "o" || char == "u"){
+//         return char
+//     }
+// })
+// console.log(filArr)
+
+
+
